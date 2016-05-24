@@ -1,4 +1,5 @@
-Reunión del 24/5/2016:
+**Reunión del 24/5/2016**
+***
 
 
 Hasta el dia de la fecha, el equipo desarrollador se encargó de crear la base de datos del sistema para poder simular las historias de usuario en las que se trabajarán durante el primer sprint. Además se trabajó en las historias de usuario “iniciar sesión”, “cerrar sesion” y “recuperar contraseña”. 
