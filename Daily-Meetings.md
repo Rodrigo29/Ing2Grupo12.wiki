@@ -22,3 +22,16 @@ Hasta el dia de la fecha, el equipo desarrollador se encargó de trabajar en las
 En el día de la fecha se establecieron las tareas a realizar hasta la siguiente reunión, las cuales serán las historias de usuario “visualizar tipo”, “visualizar listado de hospedajes” y “detalle del hospedaje”.  
 
 El problema que ha surgido durante el desarrollo de la historia de usuario “cargar tipo” fue la carga de un tipo ya existente. En el caso de la historia de usuario “eliminar tipo”, la complicación que el equipo desarrollador tuvo, fue a la hora de eliminar un tipo de hospedaje que estaba siendo utilizado en alguna publicación.
+
+
+
+***
+****Reunión del 30/5/2016:****
+***
+
+
+Hasta el dia de la fecha, el equipo desarrollador se encargó de trabajar en las historias de usuario “visualizar tipo”, “visualizar listado de hospedajes” y “detalle del hospedaje”. 
+
+En el día de la fecha se establecieron las tareas a realizar hasta la siguiente reunión, las cuales serán las historias de usuario “registrar usuario”, “modificar cuenta” y “ser usuario premium”.  
+
+Los problemas que han surgido durante el desarrollo de las historias de usuario han sido principalmente de diseño. El problema con la historia de usuario “visualizar listado de hospedajes” fue hacer que la imagen del hospedaje se vea redondeada. En el caso de la historia de usuario “detalle del hospedaje”, la complicación que el equipo desarrollador tuvo, fue a la hora de implementar un método por el cual el detalle del hospedaje se vea diferente cuando tenga o no comentarios.
