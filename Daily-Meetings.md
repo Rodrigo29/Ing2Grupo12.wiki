@@ -26,7 +26,7 @@ El problema que ha surgido durante el desarrollo de la historia de usuario “ca
 
 
 ***
-****Reunión del 30/5/2016:****
+**Reunión del 30/5/2016:**
 ***
 
 
