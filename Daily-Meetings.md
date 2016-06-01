@@ -35,3 +35,15 @@ Hasta el dia de la fecha, el equipo desarrollador se encargó de trabajar en las
 En el día de la fecha se establecieron las tareas a realizar hasta la siguiente reunión, las cuales serán las historias de usuario “registrar usuario”, “modificar cuenta” y “ser usuario premium”.  
 
 Los problemas que han surgido durante el desarrollo de las historias de usuario han sido principalmente de diseño. El problema con la historia de usuario “visualizar listado de hospedajes” fue hacer que la imagen del hospedaje se vea redondeada. En el caso de la historia de usuario “detalle del hospedaje”, la complicación que el equipo desarrollador tuvo, fue a la hora de implementar un método por el cual el detalle del hospedaje se vea diferente cuando tenga o no comentarios.
+
+
+
+***
+**Reunión del 01/6/2016:**
+***
+
+Hasta el dia de la fecha, el equipo desarrollador se encargó de trabajar en las historias de usuario “registrar usuario”, “modificar cuenta” y “ser usuario premium”. 
+
+No se han establecido tareas a realizar, dado que la fecha de entrega de nuestro producto es el 04/6/2016.  
+
+El problema que ha surgido durante el desarrollo de la historia de usuario “registrar usuario” ha sido el manejo de errores (datos inválidos, campos vacíos, contraseñas que no coinciden) a la hora de ingresar el usuario los datos necesarios para registrarse en el sitio, si alguno de estos datos es erróneo para el sistema, los datos persistirán para modificar solo el campo incorrecto. En el caso de la historia de usuario “modificar cuenta”, el inconveniente fue mostrar los datos de la cuenta del usuario en el campo correspondiente. Mientras que en “ser usuario premium”, el problema surgió a la hora de validar la tarjeta para el pago único.
