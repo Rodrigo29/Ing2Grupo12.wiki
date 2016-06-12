@@ -51,7 +51,7 @@ El problema que ha surgido durante el desarrollo de la historia de usuario “re
 
 
 ***
-**Reunión del 12/6/2016:**
+**Reunión del 10/6/2016:**
 ***
 
 En el día de la fecha se establecieron las tareas a realizar hasta la siguiente reunión, las cuales serán las historias de usuario “buscar/filtrar couch”, “publicar couch” y “eliminar couch”.
