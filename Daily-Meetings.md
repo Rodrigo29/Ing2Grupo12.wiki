@@ -47,3 +47,11 @@ Hasta el dia de la fecha, el equipo desarrollador se encargó de trabajar en las
 No se han establecido tareas a realizar, dado que la fecha de entrega de nuestro producto es el 04/6/2016.  
 
 El problema que ha surgido durante el desarrollo de la historia de usuario “registrar usuario” ha sido el manejo de errores (datos inválidos, campos vacíos, contraseñas que no coinciden) a la hora de ingresar el usuario los datos necesarios para registrarse en el sitio, si alguno de estos datos es erróneo para el sistema, los datos persistirán para modificar solo el campo incorrecto. En el caso de la historia de usuario “modificar cuenta”, el inconveniente fue mostrar los datos de la cuenta del usuario en el campo correspondiente. Mientras que en “ser usuario premium”, el problema surgió a la hora de validar la tarjeta para el pago único.
+
+
+
+***
+**Reunión del 12/6/2016:**
+***
+
+En el día de la fecha se establecieron las tareas a realizar hasta la siguiente reunión, las cuales serán las historias de usuario “buscar/filtrar couch”, “publicar couch” y “eliminar couch”.
