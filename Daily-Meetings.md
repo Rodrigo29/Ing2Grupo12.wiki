@@ -67,3 +67,15 @@ Hasta el dia de la fecha, el equipo desarrollador se encargó de trabajar en las
 En el día de la fecha se establecieron las tareas a realizar hasta la siguiente reunión, las cuales serán las historias de usuario “despublicar couch”, “modificar couch” y “reservar couch”.  
 
 El problema que ha surgido durante el desarrollo de la historia de usuario “buscar/filtrar couch” fue a la hora de consultar la base de datos para que la búsqueda funcione. En el caso de la historia de usuario “publicar couch”, la complicación que el equipo desarrollador tuvo, fue a la hora de cargar las fotos del couch a publicar. En cuanto a la historia de usuario “eliminar couch”, el problema surgió al momento de eliminar un hospedaje con reservas.
+
+
+
+***
+**Reunión del 16/6/2016:**
+***
+
+Hasta el dia de la fecha, el equipo desarrollador se encargó de trabajar en las historias de usuario “despublicar couch”, “modificar couch” y “reservar couch”.
+
+En el día de la fecha se establecieron las tareas a realizar hasta la siguiente reunión, las cuales serán las historias de usuario “aceptar reserva” y  “rechazar reserva”.  
+
+El problema que ha surgido durante el desarrollo de la historia de usuario “despublicar couch” fue en cuanto a diseño, a la hora de intercambiar el valor del botón de despublicar. En el caso de la historia de usuario “modificar couch”, la complicación que el equipo desarrollador tuvo, fue al momento de modificar las fotos del couch. En cuanto a la historia de usuario “reservar couch”, el problema surgió al momento de trabajar con las fechas de ingreso y egreso de la reserva.
