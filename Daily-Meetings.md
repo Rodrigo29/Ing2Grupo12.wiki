@@ -79,3 +79,15 @@ Hasta el dia de la fecha, el equipo desarrollador se encargó de trabajar en las
 En el día de la fecha se establecieron las tareas a realizar hasta la siguiente reunión, las cuales serán las historias de usuario “aceptar reserva” y  “rechazar reserva”.  
 
 El problema que ha surgido durante el desarrollo de la historia de usuario “despublicar couch” fue en cuanto a diseño, a la hora de intercambiar el valor del botón de despublicar. En el caso de la historia de usuario “modificar couch”, la complicación que el equipo desarrollador tuvo, fue al momento de modificar las fotos del couch. En cuanto a la historia de usuario “reservar couch”, el problema surgió al momento de trabajar con las fechas de ingreso y egreso de la reserva.
+
+
+
+***
+**Reunión del 20/6/2016:**
+***
+
+Hasta el dia de la fecha, el equipo desarrollador se encargó de trabajar en las historias de usuario “aceptar reserva” y  “rechazar reserva”.
+
+En el día de la fecha se establecieron las tareas a realizar hasta la siguiente reunión, las cuales serán las historias de usuario “calificar hospedaje” y “calificar visitante”.
+
+El problema que ha surgido durante el desarrollo de la historia de usuario “aceptar reserva” fue a la hora de aceptar una reserva, y que se rechacen automáticamente las demás reservas de ese couch que coinciden en las fechas de la que fue aceptada. En el caso de la historia de usuario “rechazar reserva”, la complicación que el equipo desarrollador tuvo, fue al momento de enviar el correo que informa que la reserva fue rechazada.
