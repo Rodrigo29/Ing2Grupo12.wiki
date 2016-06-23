@@ -91,3 +91,15 @@ Hasta el dia de la fecha, el equipo desarrollador se encargó de trabajar en las
 En el día de la fecha se establecieron las tareas a realizar hasta la siguiente reunión, las cuales serán las historias de usuario “calificar hospedaje” y “calificar visitante”.
 
 El problema que ha surgido durante el desarrollo de la historia de usuario “aceptar reserva” fue a la hora de aceptar una reserva, y que se rechacen automáticamente las demás reservas de ese couch que coinciden en las fechas de la que fue aceptada. En el caso de la historia de usuario “rechazar reserva”, la complicación que el equipo desarrollador tuvo, fue al momento de enviar el correo que informa que la reserva fue rechazada.
+
+
+
+***
+**Reunión del 23/6/2016:**
+***
+
+Hasta el dia de la fecha, el equipo desarrollador se encargó de trabajar en las historias de usuario “calificar hospedaje” y “calificar visitante”.
+
+No se han establecido tareas a realizar, dado que la fecha de entrega de nuestro producto es el 25/6/2016.
+
+El problema que ha surgido durante el desarrollo de la historia de usuario “calificar hospedaje” tanto como en la historia de usuario “calificar visitante” fue a la hora de poder puntuar teniendo en cuenta la fecha de egreso de la reserva.
