@@ -111,5 +111,7 @@ El problema que ha surgido durante el desarrollo de la historia de usuario “ca
 ***
 En el día de la fecha el equipo se ha reunido para planificar el ultimo sprint de cara a la última demo a presentar a nuestro cliente.
 Se ha establecido el desarrollo de las siguientes historias de usuario: "aceptar una reserva", "rechazar una reserva"(dichas historias fueron revisadas ya que el cliente no las aceptó en la última presentación de la demo), "calificar a visitante ya hospedado", "obtener reporte de ganancias(admin)" y "preguntar sobre couch publicado".
+
 Como problemas tuvimos que reveer la solución a las historias de usuario "aceptar una reserva" y "rechazar una reserva", ya que nuestro cliente no estuvo de acuerdo con las caracteristicas implementadas.
+
 Fecha del próximo meeting: 4/7/2016.
