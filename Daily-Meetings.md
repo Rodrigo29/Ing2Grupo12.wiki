@@ -103,3 +103,13 @@ Hasta el dia de la fecha, el equipo desarrollador se encargó de trabajar en las
 No se han establecido tareas a realizar, dado que la fecha de entrega de nuestro producto es el 25/6/2016.
 
 El problema que ha surgido durante el desarrollo de la historia de usuario “calificar hospedaje” tanto como en la historia de usuario “calificar visitante” fue a la hora de poder puntuar teniendo en cuenta la fecha de egreso de la reserva.
+
+
+
+***
+**Reunión del 30/6/2016:**
+***
+En el día de la fecha el equipo se ha reunido para planificar el ultimo sprint de cara a la última demo a presentar a nuestro cliente.
+Se ha establecido el desarrollo de las siguientes historias de usuario: "aceptar una reserva", "rechazar una reserva"(dichas historias fueron revisadas ya que el cliente no las aceptó en la última presentación de la demo), "calificar a visitante ya hospedado", "obtener reporte de ganancias(admin)" y "preguntar sobre couch publicado".
+Como problemas tuvimos que reveer la solución a las historias de usuario "aceptar una reserva" y "rechazar una reserva", ya que nuestro cliente no estuvo de acuerdo con las caracteristicas implementadas.
+Fecha del próximo meeting: 4/7/2016.
