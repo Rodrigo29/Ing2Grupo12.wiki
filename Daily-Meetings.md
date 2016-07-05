@@ -109,9 +109,20 @@ El problema que ha surgido durante el desarrollo de la historia de usuario “ca
 ***
 **Reunión del 30/6/2016:**
 ***
+
 En el día de la fecha el equipo se ha reunido para planificar el ultimo sprint de cara a la última demo a presentar a nuestro cliente.
 Se ha establecido el desarrollo de las siguientes historias de usuario: "aceptar una reserva", "rechazar una reserva"(dichas historias fueron revisadas ya que el cliente no las aceptó en la última presentación de la demo), "calificar a visitante ya hospedado", "obtener reporte de ganancias(admin)" y "preguntar sobre couch publicado".
 
 Como problemas tuvimos que reveer la solución a las historias de usuario "aceptar una reserva" y "rechazar una reserva", ya que nuestro cliente no estuvo de acuerdo con las caracteristicas implementadas.
 
 Fecha del próximo meeting: 4/7/2016.
+
+
+***
+**Reunión del 4/7/2016:**
+***
+
+Hasta el día de la fecha el equipo de desarrollo se encargó de revisar las historias "aceptar una reserva" y "rechazar una reserva" pudiendo efectivamente acentuar los cambios solicitados por el cliente. 
+Asimismo se trabajó en las historias "calificar a visitante ya hospedado", "obtener reporte de ganancias(admin)" y "preguntar sobre couch publicado". 
+Los problemas surgidos fueron: En  "calificar a visitante ya hospedado" validar bien las fechas . En "obtener reporte de ganancias(admin)" fue en cuanto a diseño y en la decisión de cuánta información mostrar en el reporte. En "preguntar sobre couch publicado" la forma establecer la relacion entre pregunta y respuesta.
+Se estableció la realizacion de las siguientes historias de usuario: "responder preguntas sobre couch publicado","ver mis hospedajes" y "ver mi historial de hospedajes(dónde me quedé)".
