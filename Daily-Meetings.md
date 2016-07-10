@@ -110,7 +110,9 @@ El problema que ha surgido durante el desarrollo de la historia de usuario “ca
 **Reunión del 30/6/2016:**
 ***
 
-En el día de la fecha el equipo se ha reunido para planificar el último sprint de cara a la última demo a presentar a nuestro cliente. Se ha establecido el desarrollo de las siguientes historias de usuario: "aceptar una reserva", "rechazar una reserva" y "calificar a visitante ya hospedado" (dichas historias deberán ser revisadas ya que el cliente no las aceptó en la última presentación de la demo), "obtener reporte de ganancias(admin)" y "preguntar sobre couch publicado".
+En el día de la fecha el equipo se ha reunido para planificar el último sprint de cara a la última demo a presentar a nuestro cliente. 
+
+Se ha establecido el desarrollo de las siguientes historias de usuario: "aceptar una reserva", "rechazar una reserva" y "calificar a visitante ya hospedado" (dichas historias deberán ser revisadas ya que el cliente no las aceptó en la última presentación de la demo), "obtener reporte de ganancias(admin)" y "ver mis hospedajes".
 
 Fecha del próximo meeting: 4/7/2016.
 
@@ -120,8 +122,24 @@ Fecha del próximo meeting: 4/7/2016.
 **Reunión del 4/7/2016:**
 ***
 
-Hasta el día de la fecha el equipo de desarrollo se encargó de revisar las historias "aceptar una reserva", "rechazar una reserva" y "calificar a visitante ya hospedado", pudiendo efectivamente acentuar los cambios solicitados por el cliente. Asimismo se trabajó en las historias "obtener reporte de ganancias(admin)" y "preguntar sobre couch publicado".
+Hasta el día de la fecha el equipo de desarrollo se encargó de revisar las historias "aceptar una reserva", "rechazar una reserva" y "calificar a visitante ya hospedado", pudiendo efectivamente acentuar los cambios solicitados por el cliente. Asimismo se trabajó en las historias "obtener reporte de ganancias(admin)" y "ver mis hospedajes".
 
-Los problemas surgidos fueron: En "obtener reporte de ganancias(admin)" fue en cuanto a diseño y en la decisión de cuánta información mostrar en el reporte. En "preguntar sobre couch publicado" la forma de establecer la relación entre pregunta y respuesta. 
+Los problemas surgidos fueron: En "obtener reporte de ganancias(admin)" fue en cuanto a diseño y en la decisión de cuánta información mostrar en el reporte. En "ver mis hospedajes" fue en base a diseño de la presentación. 
 
-Se estableció la realización de las siguientes historias de usuario: "responder preguntas sobre couch publicado","ver mis hospedajes" y "ver mi historial de hospedajes (donde me quedé)".
+Se estableció la realización de las siguientes historias de usuario: “obtener reporte de solicitudes (admin)", “preguntar sobre un couch” y “responder sobre mi couch”.
+
+Fecha del próximo meeting: 7/7/16
+
+
+
+***
+**Reunión del 7/7/2016:**
+***
+
+Hasta el día de la fecha el equipo de desarrollo trabajó en las historias de usuario “obtener reporte de solicitudes (admin)", “preguntar sobre un couch” y “responder sobre mi couch”.
+
+Los problemas surgidos fueron:  En “obtener reporte de solicitudes (admin)”, fue en cuanto a diseño y en decisión de la información a mostrar y su distribución. En "preguntar sobre un couch", tanto como en “responder sobre mi couch”, fue la forma de establecer la relación entre pregunta y respuesta. 
+
+Se estableció la realización de las siguientes historias de usuario hasta la siguiente reunión: “ver donde me quedé” y “re-publicar un couch”.
+
+Fecha del próximo meeting: 11/7/16
