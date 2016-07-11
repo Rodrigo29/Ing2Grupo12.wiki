@@ -143,3 +143,17 @@ Los problemas surgidos fueron:  En “obtener reporte de solicitudes (admin)”,
 Se estableció la realización de las siguientes historias de usuario hasta la siguiente reunión: “ver donde me quedé” y “re-publicar un couch”.
 
 Fecha del próximo meeting: 11/7/16
+
+
+
+***
+**Reunión del 11/7/2016:**
+***
+
+Hasta el día de la fecha el equipo de desarrollo trabajó en las historias de usuario “ver donde me quedé” y “re-publicar un couch”.
+
+Los problemas surgidos fueron:  En el caso de “ver donde me quedé”, el problema surgió a la hora de diseñar y tener en cuenta los datos a mostrar del hospedaje donde me quedé. Mientras que en “re-publicar un couch” la complicación fue el trabajo con la base de datos del sistema.
+
+Se estableció la realización de las siguientes historias de usuario hasta la siguiente reunión: “buscar por disponibilidad de fechas” y “opinar al puntuar”.
+
+Fecha del próximo meeting: 13/7/16
