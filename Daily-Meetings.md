@@ -157,3 +157,14 @@ Los problemas surgidos fueron:  En el caso de “ver donde me quedé”, el prob
 Se estableció la realización de las siguientes historias de usuario hasta la siguiente reunión: “buscar por disponibilidad de fechas” y “opinar al puntuar”.
 
 Fecha del próximo meeting: 13/7/16
+
+
+***
+**Reunión del 13/7/2016:**
+***
+
+Hasta el día de la fecha el equipo de desarrollo trabajó en las historias de usuario “buscar por disponibilidad de fechas” y “opinar al puntuar”.
+
+Los problemas surgidos fueron:  En el caso de “buscar por disponibilidad de fechas” fue el planteo de los casos bases para que la búsqueda sea efectiva, además de las consultas a la base de datos. En cuanto a la historia de usuario “opinar al puntuar”, fue estético.
+
+No se han establecido tareas a realizar, dado que la fecha de entrega de nuestro producto es el 14/7/2016.
